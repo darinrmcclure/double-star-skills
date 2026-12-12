@@ -1,0 +1,22 @@
+{
+  "name": "double-star-skills",
+  "version": "0.1.0",
+  "description": "Two research and music skills: Munger This traces a link, post, quote or claim to its source, checks incentives and facts, and gives the bottom line first; Perfect Pitch writes and tweaks production-brief sound prompts for AI music tools.",
+  "author": {
+    "name": "Darin R. McClure"
+  },
+  "license": "MIT",
+  "keywords": [
+    "munger this",
+    "perfect pitch",
+    "fact check",
+    "incentives",
+    "sound prompt"
+  ],
+  "logo": "assets/logo.svg",
+  "skills": [
+    "./skills/munger-this/",
+    "./skills/perfect-pitch/"
+  ],
+  "repository": "https://github.com/darinrmcclure/double-star-skills"
+}
