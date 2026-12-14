@@ -1,7 +1,7 @@
 {
   "name": "double-star-skills",
   "version": "0.1.0",
-  "description": "Two research and music skills: Munger This traces a link, post, quote or claim to its source, checks incentives and facts, and gives the bottom line first; Perfect Pitch writes and tweaks production-brief sound prompts for AI music tools.",
+  "description": "Three skills: Munger This traces a link, post, quote or claim to its source, checks incentives and facts, and gives the bottom line first; Perfect Pitch writes and tweaks production-brief sound prompts for AI music tools; Two Rounds, Then Ask caps any back-and-forth at two rounds, then hands the owner options and a recommendation.",
   "author": {
     "name": "Darin R. McClure"
   },
@@ -11,12 +11,14 @@
     "perfect pitch",
     "fact check",
     "incentives",
-    "sound prompt"
+    "sound prompt",
+    "two rounds then ask"
   ],
   "logo": "assets/logo.svg",
   "skills": [
     "./skills/munger-this/",
-    "./skills/perfect-pitch/"
+    "./skills/perfect-pitch/",
+    "./skills/two-rounds-then-ask/"
   ],
   "repository": "https://github.com/darinrmcclure/double-star-skills"
 }
