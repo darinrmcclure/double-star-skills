@@ -1,6 +1,6 @@
 # double-star-skills
 
-Three skills for Grok, by Darin R. McClure. Skills only: no MCP server, no scripts, no network calls.
+Four skills for Grok, by Darin R. McClure. Skills only: no MCP server, no scripts, no network calls.
 
 ## Skills
 
@@ -22,6 +22,12 @@ Caps any back-and-forth with someone else (a person, another bot, a business, a 
 
 **Trigger:** whenever a bot is negotiating or settling a plan, price, time or answer with someone else.
 
+### Ring Roulette (`skills/ring-roulette`)
+
+Once a day, or whenever the owner asks, draws one random person from the owner's phone contacts and suggests them as someone to call. It skips businesses, entries with no phone number, anyone already picked and anyone on the owner's private do-not-pick list, then asks the owner on a question card whether they'll call, already talked, or want to skip, and logs the answer privately. The owner decides, and the bot never calls, texts or contacts anyone. **Grok Bot only:** it needs Grok Bot's iPhone connection (contacts), so it won't work where that connection is unavailable.
+
+**Trigger:** ask for one random person from your contacts to call, or set it up as a daily routine.
+
 ## Install
 
 Once listed, open double-star-skills in the Grok plugin marketplace and choose to add it. To try it before listing, point your Grok plugin settings at this folder or at its repository, https://github.com/darinrmcclure/double-star-skills, following the plugin documentation for your app. These skills make no network calls and need no accounts or credentials.
@@ -32,6 +38,7 @@ Once listed, open double-star-skills in the Grok plugin marketplace and choose t
 - `skills/munger-this/SKILL.md`
 - `skills/perfect-pitch/SKILL.md`
 - `skills/towel-toss/SKILL.md`
+- `skills/ring-roulette/SKILL.md`
 - `assets/logo.svg`: the logo
 - `assets/logo-512.png`: the logo as a 512×512 PNG
 - `LICENSE`: MIT License
