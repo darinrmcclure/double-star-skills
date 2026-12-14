@@ -1,9 +1,6 @@
 # double-star-skills
 
 Three skills for Grok, by Darin R. McClure. Skills only: no MCP server, no scripts, no network calls.
-
-**Status: draft for the author's review. Not published.**
-
 ## Skills
 
 ### Munger This (`skills/munger-this`)
