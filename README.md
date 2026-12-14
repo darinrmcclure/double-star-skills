@@ -30,7 +30,7 @@ Once a day, or whenever the owner asks, draws one random person from the owner's
 
 ## Install
 
-Once listed, open double-star-skills in the Grok plugin marketplace and choose to add it. To try it before listing, point your Grok plugin settings at this folder or at its repository, https://github.com/darinrmcclure/double-star-skills, following the plugin documentation for your app. These skills make no network calls and need no accounts or credentials.
+Once listed, open double-star-skills in the Grok plugin marketplace and choose to add it. To try it before listing, point your Grok plugin settings at this folder or at its repository, https://github.com/darinrmcclure/double-star-skills, following the plugin documentation for your app. These skills make no network calls of their own and need no accounts or credentials, except Ring Roulette, which is Grok Bot only and needs the iPhone contacts connection.
 
 ## Layout
 
@@ -39,6 +39,7 @@ Once listed, open double-star-skills in the Grok plugin marketplace and choose t
 - `skills/perfect-pitch/SKILL.md`
 - `skills/towel-toss/SKILL.md`
 - `skills/ring-roulette/SKILL.md`
+- `skills/ring-roulette/do-not-pick.example.md`
 - `assets/logo.svg`: the logo
 - `assets/logo-512.png`: the logo as a 512×512 PNG
 - `LICENSE`: MIT License
