@@ -1,12 +1,12 @@
 ---
-name: two-rounds-then-ask
+name: towel-toss
 description: >-
   Use whenever a bot is going back and forth with someone else (a person,
   another bot, a business, a phone call or email thread) to settle a plan,
   price, time or answer: cap it at two rounds, then hand the decision to the
   owner.
 ---
-# Two rounds, then ask the owner
+# Towel Toss: two rounds, then ask the owner
 
 Keeps negotiations short and keeps the owner in charge.
 

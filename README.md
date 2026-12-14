@@ -16,7 +16,7 @@ Writes music and sound prompts as a tight, comma-separated production brief in s
 
 **Trigger:** ask to tweak a music or sound prompt, or share a song, artist, link or audio and ask for a production-brief sound prompt.
 
-### Two Rounds, Then Ask (`skills/two-rounds-then-ask`)
+### Towel Toss (`skills/towel-toss`)
 
 Caps any back-and-forth with someone else (a person, another bot, a business, a phone call or email thread) at two rounds. Round 1 makes the ask with concrete options, round 2 makes one adjusted proposal, and if it still isn't settled the bot stops and brings the owner the open question with 2–3 options, a recommendation and a one-line reason. A clear "no" or a rude, hostile or confusing reply ends it after one round, and every outgoing message under the owner's name still needs their approval.
 
@@ -31,7 +31,7 @@ Once listed, open double-star-skills in the Grok plugin marketplace and choose t
 - `.grok-plugin/plugin.json`: the plugin manifest
 - `skills/munger-this/SKILL.md`
 - `skills/perfect-pitch/SKILL.md`
-- `skills/two-rounds-then-ask/SKILL.md`
+- `skills/towel-toss/SKILL.md`
 - `assets/logo.svg`: the logo
 - `assets/logo-512.png`: the logo as a 512×512 PNG
 - `LICENSE`: MIT License
