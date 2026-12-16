@@ -1,7 +1,7 @@
 {
   "name": "double-star-skills",
   "version": "0.1.0",
-  "description": "Four skills: Munger This traces a link, post, quote or claim to its source, checks incentives and facts, and gives the bottom line first; Perfect Pitch writes and tweaks production-brief sound prompts for AI music tools; Towel Toss caps any back-and-forth at two rounds, then hands the owner options and a recommendation; Ring Roulette suggests one random person from the owner's phone contacts each day as someone to call, without contacting anyone (Grok Bot only, needs the iPhone contacts connection).",
+  "description": "Five skills: Munger This traces a link, post, quote or claim to its source, checks incentives and facts, and gives the bottom line first; Perfect Pitch writes and tweaks production-brief sound prompts for AI music tools; Towel Toss caps any back-and-forth at two rounds, then hands the owner options and a recommendation; Ring Roulette suggests one random person from the owner's phone contacts each day as someone to call, without contacting anyone (Grok Bot only, needs the iPhone contacts connection); Smoke Signal sends one owner-approved text from the owner's Google Voice number (Grok Bot only, needs the bot's browser signed into Google Voice, US only).",
   "author": {
     "name": "Darin R. McClure"
   },
@@ -14,14 +14,18 @@
     "sound prompt",
     "towel toss",
     "two rounds then ask",
-    "ring roulette"
+    "ring roulette",
+    "smoke signal",
+    "google voice",
+    "sms"
   ],
   "logo": "assets/logo.svg",
   "skills": [
     "./skills/munger-this/",
     "./skills/perfect-pitch/",
     "./skills/towel-toss/",
-    "./skills/ring-roulette/"
+    "./skills/ring-roulette/",
+    "./skills/smoke-signal/"
   ],
   "repository": "https://github.com/darinrmcclure/double-star-skills"
 }

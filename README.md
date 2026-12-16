@@ -1,6 +1,6 @@
 # double-star-skills
 
-Four skills for Grok, by Darin R. McClure. Skills only: no MCP server, no scripts, no network calls.
+Five skills for Grok, by Darin R. McClure. Skills only: no MCP server, no scripts, no network calls.
 
 ## Skills
 
@@ -28,9 +28,15 @@ Once a day, or whenever the owner asks, draws one random person from the owner's
 
 **Trigger:** ask for one random person from your contacts to call, or set it up as a daily routine.
 
+### Smoke Signal (`skills/smoke-signal`)
+
+Sends one text (SMS) from the owner's Google Voice number. The bot confirms the recipient (only a number the owner typed or picked), shows the exact wording, waits for the owner's own-words yes, sends it once through Google Voice on the web, then checks the thread and reports the from and to numbers, the text and the time with a screenshot. It never sends twice, never edits the approved words and never replies to incoming texts on its own. **Grok Bot only:** it needs the bot's browser signed into the owner's Google Voice account, and Google Voice is US only.
+
+**Trigger:** ask the bot to text someone from your Google Voice number, for example "text 615-555-0100 and say I'm running late."
+
 ## Install
 
-Once listed, open double-star-skills in the Grok plugin marketplace and choose to add it. To try it before listing, point your Grok plugin settings at this folder or at its repository, https://github.com/darinrmcclure/double-star-skills, following the plugin documentation for your app. These skills make no network calls of their own and need no accounts or credentials, except Ring Roulette, which is Grok Bot only and needs the iPhone contacts connection.
+Once listed, open double-star-skills in the Grok plugin marketplace and choose to add it. To try it before listing, point your Grok plugin settings at this folder or at its repository, https://github.com/darinrmcclure/double-star-skills, following the plugin documentation for your app. These skills make no network calls of their own and need no accounts or credentials, except Ring Roulette, which is Grok Bot only and needs the iPhone contacts connection, and Smoke Signal, which is Grok Bot only and needs the bot's browser signed into Google Voice.
 
 ## Layout
 
@@ -40,6 +46,7 @@ Once listed, open double-star-skills in the Grok plugin marketplace and choose t
 - `skills/towel-toss/SKILL.md`
 - `skills/ring-roulette/SKILL.md`
 - `skills/ring-roulette/do-not-pick.example.md`
+- `skills/smoke-signal/SKILL.md`
 - `assets/logo.svg`: the logo
 - `assets/logo-512.png`: the logo as a 512×512 PNG
 - `LICENSE`: MIT License
