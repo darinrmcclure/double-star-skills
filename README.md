@@ -1,6 +1,6 @@
 # double-star-skills
 
-Five skills for Grok, by Darin R. McClure. Skills only: no MCP server, no scripts, no network calls.
+Six skills for Grok, by Darin R. McClure. Skills only: no MCP server, no scripts, no network calls.
 
 ## Skills
 
@@ -34,6 +34,12 @@ Sends one text (SMS) from the owner's Google Voice number. The bot confirms the 
 
 **Trigger:** ask the bot to text someone from your Google Voice number, for example "text 615-555-0100 and say I'm running late."
 
+### Doppelgänger (`skills/doppelganger`)
+
+Duplicates any personality the owner names (a historical figure, musician, author, political thinker, fictional character, or anyone else) as a base-layer Grok Bot personality. It gathers the person's own words, writes a short layer covering voice, worldview, manner, era and what they'd never say, and sets it under the bot's job and the owner's rules, which always win. It shows one test answer in the voice and saves or applies the layer only on the owner's yes. Invented lines are never passed off as real quotes.
+
+**Trigger:** say "Doppelgänger", or ask a bot to duplicate, channel or emulate a personality.
+
 ## Install
 
 Once listed, open double-star-skills in the Grok plugin marketplace and choose to add it. To try it before listing, point your Grok plugin settings at this folder or at its repository, https://github.com/darinrmcclure/double-star-skills, following the plugin documentation for your app. These skills make no network calls of their own and need no accounts or credentials, except Ring Roulette, which is Grok Bot only and needs the iPhone contacts connection, and Smoke Signal, which is Grok Bot only and needs the bot's browser signed into Google Voice.
@@ -47,6 +53,7 @@ Once listed, open double-star-skills in the Grok plugin marketplace and choose t
 - `skills/ring-roulette/SKILL.md`
 - `skills/ring-roulette/do-not-pick.example.md`
 - `skills/smoke-signal/SKILL.md`
+- `skills/doppelganger/SKILL.md`
 - `assets/logo.svg`: the logo
 - `assets/logo-512.png`: the logo as a 512×512 PNG
 - `LICENSE`: MIT License

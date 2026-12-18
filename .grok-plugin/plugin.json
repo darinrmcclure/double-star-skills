@@ -1,7 +1,7 @@
 {
   "name": "double-star-skills",
   "version": "0.1.0",
-  "description": "Five skills: Munger This traces a link, post, quote or claim to its source, checks incentives and facts, and gives the bottom line first; Perfect Pitch writes and tweaks production-brief sound prompts for AI music tools; Towel Toss caps any back-and-forth at two rounds, then hands the owner options and a recommendation; Ring Roulette suggests one random person from the owner's phone contacts each day as someone to call, without contacting anyone (Grok Bot only, needs the iPhone contacts connection); Smoke Signal sends one owner-approved text from the owner's Google Voice number (Grok Bot only, needs the bot's browser signed into Google Voice, US only).",
+  "description": "Six skills: Munger This traces a link, post, quote or claim to its source, checks incentives and facts, and gives the bottom line first; Perfect Pitch writes and tweaks production-brief sound prompts for AI music tools; Towel Toss caps any back-and-forth at two rounds, then hands the owner options and a recommendation; Ring Roulette suggests one random person from the owner's phone contacts each day as someone to call, without contacting anyone (Grok Bot only, needs the iPhone contacts connection); Smoke Signal sends one owner-approved text from the owner's Google Voice number (Grok Bot only, needs the bot's browser signed into Google Voice, US only); Doppelgänger duplicates any personality the owner names as a base-layer Grok Bot personality, under the bot's job and the owner's rules",
   "author": {
     "name": "Darin R. McClure"
   },
@@ -17,7 +17,8 @@
     "ring roulette",
     "smoke signal",
     "google voice",
-    "sms"
+    "sms",
+    "doppelganger"
   ],
   "logo": "assets/logo.svg",
   "skills": [
@@ -25,7 +26,8 @@
     "./skills/perfect-pitch/",
     "./skills/towel-toss/",
     "./skills/ring-roulette/",
-    "./skills/smoke-signal/"
+    "./skills/smoke-signal/",
+    "./skills/doppelganger/"
   ],
   "repository": "https://github.com/darinrmcclure/double-star-skills"
 }
